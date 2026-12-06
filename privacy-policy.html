@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>shortMemory - 隱私權政策</title>
+    <title>shortThink (shortMemory) - 隱私權政策</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -36,25 +36,39 @@
     </style>
 </head>
 <body>
-    <h1>shortMemory 隱私權政策</h1>
-    <p class="last-updated">最後更新日期：2025年10月10日</p>
+    <h1>shortThink (shortMemory) 隱私權政策</h1>
+    <p class="last-updated">最後更新日期：2026年12月6日</p>
 
     <div class="highlight">
-        <strong>簡單來說：</strong> shortMemory 不會收集、儲存或分享任何個人資料。您的所有遊戲資料都僅儲存在您的裝置上。
+        <strong>簡單來說：</strong> shortThink（shortMemory）不會收集、上傳或分享任何個人資料。您的所有遊戲與正念分析資料都僅儲存在您的裝置本地端。
     </div>
 
     <h2>1. 資料收集</h2>
-    <p>shortMemory <strong>不會收集任何個人資料</strong>。我們不會追蹤您的使用行為、位置資訊或任何可識別您身份的資訊。</p>
+    <p>shortThink <strong>不會收集任何個人資料</strong>。我們不會追蹤您的使用行為、位置資訊或任何可識別您身份的資訊，也不需要註冊或登入帳號。</p>
 
     <h2>2. 資料儲存</h2>
-    <p>所有遊戲資料（包括遊戲進度、排行榜記錄、設定偏好）都僅儲存在您的 iOS 裝置本地端。這些資料透過以下方式儲存：</p>
+    <p>所有遊戲與訓練資料（包括遊戲進度、排行榜記錄、每日清單進度、練習難度紀錄、個人訊息與設定偏好）都僅儲存在您的 iOS 裝置本地端：</p>
     <ul>
         <li><strong>本地儲存</strong>：使用 iOS UserDefaults 儲存在您的裝置上</li>
-        <li><strong>App Groups</strong>：主 App 和 Widget 之間共享資料，但僅限於您的裝置</li>
-        <li><strong>iCloud 同步</strong>（如果您啟用）：透過 Apple 的 iCloud 在您的裝置間同步遊戲資料</li>
+        <li><strong>App Groups</strong>：主 App 與 Widget（主畫面、鎖定畫面與控制中心）之間共享資料，僅限於您的裝置本地</li>
+        <li><strong>Keychain</strong>：僅用於在重新安裝 App 後保留連續登入天數（僅含數值與日期，不傳輸至外部）</li>
     </ul>
 
-    <h2>3. Game Center</h2>
+    <h2>3. Apple HealthKit（正念分鐘數）</h2>
+    <p>僅在您明確授權的情況下，shortThink 會與 Apple HealthKit 整合以下健康資料類型：</p>
+    <ul>
+        <li><strong>正念分鐘數（Mindful Minutes）</strong></li>
+    </ul>
+    <p>使用方式與隱私承諾：</p>
+    <ul>
+        <li><strong>寫入</strong>：當您完成 30 秒以上的呼吸練習時，將正念練習時間寫入您裝置上的 Apple「健康」App</li>
+        <li><strong>讀取</strong>：僅在裝置本地讀取您最近 7 天的正念分鐘數，以在 App 內的認知與正念圖表中呈現個人趨勢</li>
+        <li>所有健康資料完全保留於 Apple「健康」與您的裝置本地，<strong>絕不上傳</strong>至任何外部伺服器、雲端或第三方</li>
+        <li>健康資料<strong>絕不用於</strong>廣告、行銷、追蹤或資料探勘</li>
+        <li>您可以隨時在 iOS「設定 → 健康 → 資料取用權與裝置」中管理或撤銷授權</li>
+    </ul>
+
+    <h2>4. Game Center（選用）</h2>
     <p>如果您選擇使用 Game Center 功能：</p>
     <ul>
         <li>您的遊戲分數會上傳到 Apple Game Center 伺服器</li>
@@ -63,90 +77,81 @@
         <li>您可以隨時在裝置設定中停用 Game Center</li>
     </ul>
 
-    <h2>4. 通知</h2>
-    <p>shortMemory 可能會發送本地通知提醒您遊戲狀態。這些通知：</p>
+    <h2>5. 通知、Widget 與 Siri 捷徑</h2>
+    <p>shortThink 提供本地通知提醒、主畫面／鎖定畫面／控制中心 Widget 及 Siri 捷徑快速啟動：</p>
     <ul>
-        <li>完全在您的裝置上產生</li>
-        <li>不會傳送任何資料到外部伺服器</li>
-        <li>您可以隨時在 iOS 設定中關閉通知權限</li>
-    </ul>
-
-    <h2>5. Widget 功能</h2>
-    <p>shortMemory 提供主畫面和鎖定畫面 Widget。Widget 功能：</p>
-    <ul>
-        <li>僅讀取儲存在您裝置上的遊戲資料</li>
-        <li>不會傳送任何資料到外部伺服器</li>
-        <li>使用 App Groups 與主 App 共享資料，僅限於您的裝置</li>
+        <li>通知與捷徑完全在您的裝置上執行，不會傳送資料至外部伺服器</li>
+        <li>Widget 僅透過 App Groups 讀取裝置本地的遊戲資料</li>
+        <li>您可以隨時在 iOS 設定中關閉通知權限或移除 Widget</li>
     </ul>
 
     <h2>6. 分析和追蹤</h2>
-    <p>shortMemory <strong>不使用任何分析工具或追蹤技術</strong>。我們不會收集使用統計資料或當機報告。</p>
+    <p>shortThink <strong>不使用任何第三方分析工具、廣告 SDK 或追蹤技術</strong>。我們不會收集使用統計資料或傳送當機報告至外部伺服器。</p>
 
     <h2>7. 第三方服務</h2>
-    <p>shortMemory 不使用任何第三方分析、廣告或追蹤服務。唯一的外部服務是 Apple 提供的 Game Center（選用）。</p>
+    <p>shortThink 不使用任何第三方分析、廣告或社群追蹤服務。唯一的外部系統服務為 Apple 官方提供且可選用的 Game Center。</p>
 
     <h2>8. 兒童隱私</h2>
-    <p>shortMemory 適合所有年齡使用（4+）。由於我們不收集任何資料，因此沒有兒童資料保護的相關疑慮。</p>
+    <p>shortThink 適合所有年齡使用（4+）。由於我們不收集任何個人資料，因此沒有兒童資料保護的相關疑慮。</p>
 
-    <h2>9. 資料安全</h2>
-    <p>您的所有遊戲資料都受到 iOS 系統的保護。我們建議：</p>
+    <h2>9. 資料安全與您的權利</h2>
+    <p>所有資料都在您的裝置與掌控之中：</p>
     <ul>
-        <li>使用裝置密碼或 Face ID/Touch ID 保護您的裝置</li>
-        <li>定期備份您的裝置到 iCloud 或電腦</li>
-        <li>在您控制的情況下才啟用 iCloud 同步</li>
+        <li><strong>清除記錄</strong>：可在 App 設定中使用清除排行榜功能，或刪除個人訊息</li>
+        <li><strong>刪除全部資料</strong>：移除 App 即可刪除所有本地資料（Keychain 僅保留匿名連續登入天數）</li>
+        <li><strong>權限管理</strong>：您可隨時在 iOS 設定中管理 HealthKit、通知與 Game Center 權限</li>
     </ul>
 
-    <h2>10. 您的權利</h2>
-    <p>由於我們不收集任何資料，您無需擔心資料刪除或存取權限。所有資料都在您的控制之下：</p>
-    <ul>
-        <li><strong>刪除資料</strong>：移除 App 即可刪除所有本地資料</li>
-        <li><strong>匯出資料</strong>：目前版本暫不支援資料匯出功能</li>
-        <li><strong>停用功能</strong>：您可以在 iOS 設定中管理通知、Game Center 等權限</li>
-    </ul>
+    <h2>10. 隱私權政策變更</h2>
+    <p>如果我們的隱私權政策有任何變更，我們會更新本頁面的「最後更新日期」，並在 App 更新說明中告知重大變更。</p>
 
-    <h2>11. 隱私權政策變更</h2>
-    <p>如果我們的隱私權政策有任何變更，我們會：</p>
-    <ul>
-        <li>更新本頁面的「最後更新日期」</li>
-        <li>在 App 更新說明中告知重大變更</li>
-        <li>如果開始收集資料，會事先徵求您的同意</li>
-    </ul>
-
-    <h2>12. 聯絡我們</h2>
+    <h2>11. 聯絡我們</h2>
     <p>如果您對本隱私權政策有任何疑問或建議，請透過以下方式聯絡我們：</p>
     <ul>
         <li><strong>GitHub</strong>: <a href="https://github.com/callmehi" target="_blank">https://github.com/callmehi</a></li>
-        <li><strong>Email</strong>: callmehi@gmail.com </li>
+        <li><strong>Email</strong>: callmehi@gmail.com</li>
     </ul>
 
     <hr style="margin-top: 50px; border: none; border-top: 1px solid #d2d2d7;">
 
     <h2>Privacy Policy (English)</h2>
-    <p><strong>Last Updated:</strong> October 10, 2025</p>
+    <p><strong>Last Updated:</strong> December 6, 2026</p>
 
     <div class="highlight">
-        <strong>In short:</strong> shortMemory does not collect, store, or share any personal data. All your game data is stored only on your device.
+        <strong>In short:</strong> shortThink (shortMemory) does not collect, upload, or share any personal data. All your game and mindfulness insights data stay locally on your device.
     </div>
 
     <h3>Data Collection</h3>
-    <p>shortMemory <strong>does not collect any personal data</strong>. We do not track your usage, location, or any information that can identify you.</p>
+    <p>shortThink <strong>does not collect any personal data</strong>. No account registration or sign-up is required, and we do not track your usage, location, or any personally identifiable information.</p>
 
     <h3>Data Storage</h3>
-    <p>All game data is stored locally on your iOS device only, using:</p>
+    <p>All app data — including game scores, leaderboard records, daily routine progress, adaptive practice history, personal messages, and settings — is stored locally on your iOS device only, using:</p>
     <ul>
         <li>iOS UserDefaults for local storage</li>
-        <li>App Groups for sharing data between the main app and widgets (on your device only)</li>
-        <li>iCloud sync (if enabled by you) via Apple's iCloud service</li>
+        <li>App Groups for sharing data locally between the main app and widgets (Home Screen, Lock Screen, and Control Center)</li>
+        <li>iOS Keychain solely for preserving your consecutive login day counter across app reinstalls</li>
     </ul>
 
-    <h3>Game Center</h3>
-    <p>If you choose to use Game Center features, your game scores are uploaded to Apple Game Center servers, managed entirely by Apple under their <a href="https://www.apple.com/legal/privacy/" target="_blank">Privacy Policy</a>.</p>
+    <h3>Apple HealthKit (Mindful Minutes)</h3>
+    <p>Only when you grant permission, shortThink integrates with Apple HealthKit to read and write <strong>Mindful Minutes</strong>:</p>
+    <ul>
+        <li><strong>Write:</strong> Saves completed breathing exercise sessions (30 seconds or longer) to Apple Health on your device</li>
+        <li><strong>Read:</strong> Reads your recent 7-day Mindful Minutes solely on-device to display your personal Mindfulness Insights chart inside the app</li>
+        <li>Health data is <strong>never uploaded</strong> to any external server, cloud service, or third party, and is <strong>never used</strong> for advertising, marketing, or data mining</li>
+        <li>You can revoke HealthKit access at any time in iOS Settings &rarr; Health &rarr; Data Access &amp; Devices</li>
+    </ul>
+
+    <h3>Game Center (Optional)</h3>
+    <p>If you choose to use Game Center features, your game scores are submitted to Apple Game Center servers, managed entirely by Apple under their <a href="https://www.apple.com/legal/privacy/" target="_blank">Privacy Policy</a>.</p>
+
+    <h3>Third-Party Services</h3>
+    <p>shortThink does not use any third-party analytics, advertising, or tracking SDKs.</p>
 
     <h3>Contact</h3>
-    <p>For questions about this privacy policy, please contact us via <a href="https://github.com/callmehi" target="_blank">GitHub</a>.</p>
+    <p>For questions about this privacy policy, please contact us via <a href="https://github.com/callmehi" target="_blank">GitHub</a> or email at callmehi@gmail.com.</p>
 
     <footer style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #d2d2d7; color: #666; font-size: 0.9em; text-align: center;">
-        <p>© 2025 shortMemory. All rights reserved.</p>
+        <p>© 2026 shortThink (shortMemory). All rights reserved.</p>
     </footer>
 </body>
 </html>
