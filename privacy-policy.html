@@ -37,24 +37,36 @@
 </head>
 <body>
     <h1>shortThink (shortMemory) 隱私權政策</h1>
-    <p class="last-updated">最後更新日期：2026年12月6日</p>
+    <p class="last-updated">最後更新日期：2026年12月27日</p>
 
     <div class="highlight">
-        <strong>簡單來說：</strong> shortThink（shortMemory）不會收集、上傳或分享任何個人資料。您的所有遊戲與正念分析資料都僅儲存在您的裝置本地端。
+        <strong>簡單來說：</strong> shortThink（shortMemory）的開發者不會收集您的任何個人資料，App 也沒有自己的伺服器。您的資料儲存在您的裝置上，只有在您登入 Game Center（提交分數），或您自行匯出、分享檔案時，資料才會由 App 送往其他地方。
     </div>
 
     <h2>1. 資料收集</h2>
     <p>shortThink <strong>不會收集任何個人資料</strong>。我們不會追蹤您的使用行為、位置資訊或任何可識別您身份的資訊，也不需要註冊或登入帳號。</p>
 
     <h2>2. 資料儲存</h2>
-    <p>所有遊戲與訓練資料（包括遊戲進度、排行榜記錄、每日清單進度、練習難度紀錄、個人訊息與設定偏好）都僅儲存在您的 iOS 裝置本地端：</p>
+    <p>所有遊戲與訓練資料（包括遊戲進度、排行榜記錄、每日清單進度、練習難度與成績紀錄、玩家名稱、個人訊息與設定偏好）都儲存在您的 iOS 裝置上：</p>
     <ul>
         <li><strong>本地儲存</strong>：使用 iOS UserDefaults 儲存在您的裝置上</li>
         <li><strong>App Groups</strong>：主 App 與 Widget（主畫面、鎖定畫面與控制中心）之間共享資料，僅限於您的裝置本地</li>
-        <li><strong>Keychain</strong>：僅用於在重新安裝 App 後保留連續登入天數（僅含數值與日期，不傳輸至外部）</li>
+        <li><strong>Keychain</strong>：僅用於在重新安裝 App 後保留連續登入天數（僅含天數與最後登入日期，App 不會將其傳輸至外部）</li>
+    </ul>
+    <p>如果您開啟了 iOS 的 iCloud 備份，或將裝置備份到電腦，系統的裝置備份可能包含 App 資料。這類備份由您與 Apple 管理，我們無法存取。</p>
+
+    <h2>3. 備份、匯出與匯入</h2>
+    <p>以下功能只在您主動操作時執行。App 不會自動建立備份檔，也不會將檔案傳送給我們。</p>
+    <ul>
+        <li><strong>匯出備份</strong>：在「設定 → 備份與還原」中，您可以將資料匯出成一個 JSON 檔，並自行選擇儲存位置（例如「檔案」App 或 iCloud Drive）</li>
+        <li><strong>備份檔包含</strong>：每日紀錄與挑戰排行榜（含玩家名稱、成績、時間與日期）、個人訊息的內容與建立日期、練習難度與練習成績紀錄、設定（含玩家名稱、語言、外觀、個人訊息顯示、呼吸與節拍器偏好），以及備份建立時間與 App 版本</li>
+        <li><strong>備份檔不包含</strong>：Apple「健康」資料、Game Center 帳號資料、連續登入天數、每日清單進度、通知設定，以及進行中的遊戲狀態</li>
+        <li><strong>還原備份</strong>：App 只會讀取您選擇的備份檔，並在您的裝置上處理。紀錄與個人訊息會與現有資料合併，設定則改為備份中的內容</li>
+        <li><strong>匯出與匯入個人訊息</strong>：您可以將個人訊息的文字匯出成純文字檔，再透過 iOS 分享選單傳送到您選擇的位置；也可以從您選擇的文字檔或剪貼簿匯入訊息。App 只在您確認從剪貼簿匯入時讀取剪貼簿</li>
+        <li><strong>請妥善保管匯出的檔案</strong>：App 不會為匯出的檔案加密或設定密碼，能開啟檔案的人就能讀取內容。檔案存到 iCloud Drive 或其他服務後，適用該服務的隱私權政策</li>
     </ul>
 
-    <h2>3. Apple HealthKit（正念分鐘數）</h2>
+    <h2>4. Apple HealthKit（正念分鐘數）</h2>
     <p>僅在您明確授權的情況下，shortThink 會與 Apple HealthKit 整合以下健康資料類型：</p>
     <ul>
         <li><strong>正念分鐘數（Mindful Minutes）</strong></li>
@@ -62,50 +74,53 @@
     <p>使用方式與隱私承諾：</p>
     <ul>
         <li><strong>寫入</strong>：當您完成 30 秒以上的呼吸練習時，將正念練習時間寫入您裝置上的 Apple「健康」App</li>
-        <li><strong>讀取</strong>：僅在裝置本地讀取您最近 7 天的正念分鐘數，以在 App 內的認知與正念圖表中呈現個人趨勢</li>
-        <li>所有健康資料完全保留於 Apple「健康」與您的裝置本地，<strong>絕不上傳</strong>至任何外部伺服器、雲端或第三方</li>
+        <li><strong>讀取</strong>：僅在裝置本地讀取您今日與最近 7 天的正念分鐘數，用於顯示今日分鐘數、標記每日清單的呼吸項目是否完成，以及在 App 內的圖表中呈現個人趨勢</li>
+        <li>shortThink <strong>絕不會將健康資料上傳</strong>至任何外部伺服器、雲端或第三方，健康資料也不會寫入備份檔。如果您開啟了「健康」的 iCloud 同步，該同步由 Apple 管理</li>
         <li>健康資料<strong>絕不用於</strong>廣告、行銷、追蹤或資料探勘</li>
-        <li>您可以隨時在 iOS「設定 → 健康 → 資料取用權與裝置」中管理或撤銷授權</li>
+        <li>您可以隨時在「健康」App 的個人檔案 → 隱私權 → App 中管理或撤銷授權</li>
     </ul>
 
-    <h2>4. Game Center（選用）</h2>
-    <p>如果您選擇使用 Game Center 功能：</p>
+    <h2>5. Game Center（選用）</h2>
+    <p>App 啟動時會向 Apple 確認您的 Game Center 登入狀態。如果您已登入 Game Center：</p>
     <ul>
-        <li>您的遊戲分數會上傳到 Apple Game Center 伺服器</li>
+        <li>您的主遊戲分數與救援挑戰完成時間會自動提交到 Apple Game Center 伺服器</li>
         <li>這項功能完全由 Apple 管理，遵循 <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple 隱私權政策</a></li>
-        <li>我們無法存取您的 Game Center 個人資料</li>
-        <li>您可以隨時在裝置設定中停用 Game Center</li>
+        <li>App 不會儲存您的 Game Center 個人資料，也不會將其傳送給我們</li>
+        <li>不登入 Game Center 也能使用 App；您可以隨時在裝置設定中登出 Game Center</li>
     </ul>
 
-    <h2>5. 通知、Widget 與 Siri 捷徑</h2>
+    <h2>6. 通知、Widget 與 Siri 捷徑</h2>
     <p>shortThink 提供本地通知提醒、主畫面／鎖定畫面／控制中心 Widget 及 Siri 捷徑快速啟動：</p>
     <ul>
-        <li>通知與捷徑完全在您的裝置上執行，不會傳送資料至外部伺服器</li>
+        <li>通知由您的裝置在本地排程，App 不會因通知或捷徑將資料傳送至我們或第三方的伺服器</li>
+        <li>當您透過 Siri 或「捷徑」查詢每日進度時，App 會將連續登入天數與每日清單完成數提供給系統以便回覆；Siri 對語音的處理由 Apple 管理</li>
         <li>Widget 僅透過 App Groups 讀取裝置本地的遊戲資料</li>
         <li>您可以隨時在 iOS 設定中關閉通知權限或移除 Widget</li>
     </ul>
 
-    <h2>6. 分析和追蹤</h2>
-    <p>shortThink <strong>不使用任何第三方分析工具、廣告 SDK 或追蹤技術</strong>。我們不會收集使用統計資料或傳送當機報告至外部伺服器。</p>
+    <h2>7. 分析和追蹤</h2>
+    <p>shortThink <strong>不使用任何第三方分析工具、廣告 SDK 或追蹤技術</strong>。App 不會收集使用統計資料或傳送當機報告至外部伺服器。</p>
 
-    <h2>7. 第三方服務</h2>
-    <p>shortThink 不使用任何第三方分析、廣告或社群追蹤服務。唯一的外部系統服務為 Apple 官方提供且可選用的 Game Center。</p>
+    <h2>8. 第三方服務</h2>
+    <p>shortThink 不使用任何第三方分析、廣告或社群追蹤服務。App 唯一會自動傳送資料的外部服務，是 Apple 官方提供且可選用的 Game Center。</p>
 
-    <h2>8. 兒童隱私</h2>
-    <p>shortThink 適合所有年齡使用（4+）。由於我們不收集任何個人資料，因此沒有兒童資料保護的相關疑慮。</p>
+    <h2>9. 兒童隱私</h2>
+    <p>shortThink 適合所有年齡使用（4+）。我們不會收集任何人的個人資料，包括兒童。</p>
 
-    <h2>9. 資料安全與您的權利</h2>
-    <p>所有資料都在您的裝置與掌控之中：</p>
+    <h2>10. 資料安全與您的權利</h2>
+    <p>您可以自行管理與刪除資料：</p>
     <ul>
-        <li><strong>清除記錄</strong>：可在 App 設定中使用清除排行榜功能，或刪除個人訊息</li>
-        <li><strong>刪除全部資料</strong>：移除 App 即可刪除所有本地資料（Keychain 僅保留匿名連續登入天數）</li>
-        <li><strong>權限管理</strong>：您可隨時在 iOS 設定中管理 HealthKit、通知與 Game Center 權限</li>
+        <li><strong>清除記錄</strong>：在 App 設定中使用「清除排行榜」，可刪除每日紀錄與挑戰排行榜；在個人訊息頁面可刪除單則或全部訊息</li>
+        <li><strong>練習紀錄</strong>：清除排行榜不會刪除練習紀錄。在練習難度設定中重設，可清除難度進度與近期練習紀錄；練習最佳時間與個人前 10 名會保留到您移除 App 為止</li>
+        <li><strong>刪除全部資料</strong>：移除 App 即可刪除 App 儲存在裝置上的資料，但 Keychain 中的連續登入天數與最後登入日期可能會保留</li>
+        <li><strong>App 以外的資料</strong>：清除記錄或移除 App 不會刪除您已匯出的檔案、已寫入 Apple「健康」的紀錄，或已提交到 Game Center 的分數。請在檔案的儲存位置或對應的 Apple 服務中管理</li>
+        <li><strong>權限管理</strong>：您可隨時管理 HealthKit、通知與 Game Center 權限</li>
     </ul>
 
-    <h2>10. 隱私權政策變更</h2>
+    <h2>11. 隱私權政策變更</h2>
     <p>如果我們的隱私權政策有任何變更，我們會更新本頁面的「最後更新日期」，並在 App 更新說明中告知重大變更。</p>
 
-    <h2>11. 聯絡我們</h2>
+    <h2>12. 聯絡我們</h2>
     <p>如果您對本隱私權政策有任何疑問或建議，請透過以下方式聯絡我們：</p>
     <ul>
         <li><strong>GitHub</strong>: <a href="https://github.com/callmehi" target="_blank">https://github.com/callmehi</a></li>
@@ -115,40 +130,95 @@
     <hr style="margin-top: 50px; border: none; border-top: 1px solid #d2d2d7;">
 
     <h2>Privacy Policy (English)</h2>
-    <p><strong>Last Updated:</strong> December 6, 2026</p>
+    <p><strong>Last Updated:</strong> December 27, 2026</p>
 
     <div class="highlight">
-        <strong>In short:</strong> shortThink (shortMemory) does not collect, upload, or share any personal data. All your game and mindfulness insights data stay locally on your device.
+        <strong>In short:</strong> The developer of shortThink (shortMemory) does not collect any of your personal data, and the app has no server of its own. Your data is stored on your device. The app sends data elsewhere only when you are signed in to Game Center (to submit scores) or when you export or share a file yourself.
     </div>
 
-    <h3>Data Collection</h3>
-    <p>shortThink <strong>does not collect any personal data</strong>. No account registration or sign-up is required, and we do not track your usage, location, or any personally identifiable information.</p>
+    <h3>1. Data Collection</h3>
+    <p>shortThink <strong>does not collect any personal data</strong>. We do not track your usage, location, or any personally identifiable information, and no account registration or sign-in is required.</p>
 
-    <h3>Data Storage</h3>
-    <p>All app data — including game scores, leaderboard records, daily routine progress, adaptive practice history, personal messages, and settings — is stored locally on your iOS device only, using:</p>
+    <h3>2. Data Storage</h3>
+    <p>All game and training data (including game progress, leaderboard records, daily routine progress, practice difficulty and results, player name, personal messages, and settings) is stored on your iOS device:</p>
     <ul>
-        <li>iOS UserDefaults for local storage</li>
-        <li>App Groups for sharing data locally between the main app and widgets (Home Screen, Lock Screen, and Control Center)</li>
-        <li>iOS Keychain solely for preserving your consecutive login day counter across app reinstalls</li>
+        <li><strong>Local storage:</strong> Saved on your device using iOS UserDefaults</li>
+        <li><strong>App Groups:</strong> Shares data between the main app and its widgets (Home Screen, Lock Screen, and Control Center), locally on your device only</li>
+        <li><strong>Keychain:</strong> Used solely to preserve your login streak across app reinstalls (contains only the day count and last login date; the app never transmits it)</li>
+    </ul>
+    <p>If you have turned on iCloud Backup in iOS, or back up your device to a computer, the system's device backup may include app data. Those backups are managed by you and Apple, and we cannot access them.</p>
+
+    <h3>3. Backup, Export, and Import</h3>
+    <p>The following features run only when you choose to use them. The app does not create backup files automatically and does not send files to us.</p>
+    <ul>
+        <li><strong>Export Backup:</strong> In Settings &rarr; Backup &amp; Restore, you can export your data as a single JSON file and choose where to save it (for example, the Files app or iCloud Drive)</li>
+        <li><strong>A backup file includes:</strong> daily records and challenge leaderboards (with player name, results, times, and dates), the text and creation dates of your personal messages, practice difficulty and practice results, settings (including player name, language, appearance, and personal message display, breathing, and metronome preferences), and the backup's creation time and app version</li>
+        <li><strong>A backup file does not include:</strong> Apple Health data, Game Center account data, your login streak, daily routine progress, notification settings, or the state of a game in progress</li>
+        <li><strong>Restore from Backup:</strong> The app reads only the backup file you select and processes it on your device. Records and personal messages are merged with your existing data, and settings are replaced by those in the backup</li>
+        <li><strong>Exporting and importing personal messages:</strong> You can export the text of your personal messages as a plain text file and send it to a destination you choose through the iOS share sheet. You can also import messages from a text file you select or from the clipboard. The app reads the clipboard only when you confirm a clipboard import</li>
+        <li><strong>Keep exported files safe:</strong> The app does not encrypt or password-protect exported files, so anyone who can open a file can read its contents. Once a file is saved to iCloud Drive or another service, that service's privacy policy applies</li>
     </ul>
 
-    <h3>Apple HealthKit (Mindful Minutes)</h3>
-    <p>Only when you grant permission, shortThink integrates with Apple HealthKit to read and write <strong>Mindful Minutes</strong>:</p>
+    <h3>4. Apple HealthKit (Mindful Minutes)</h3>
+    <p>Only when you explicitly grant permission, shortThink integrates with Apple HealthKit for the following health data type:</p>
     <ul>
-        <li><strong>Write:</strong> Saves completed breathing exercise sessions (30 seconds or longer) to Apple Health on your device</li>
-        <li><strong>Read:</strong> Reads your recent 7-day Mindful Minutes solely on-device to display your personal Mindfulness Insights chart inside the app</li>
-        <li>Health data is <strong>never uploaded</strong> to any external server, cloud service, or third party, and is <strong>never used</strong> for advertising, marketing, or data mining</li>
-        <li>You can revoke HealthKit access at any time in iOS Settings &rarr; Health &rarr; Data Access &amp; Devices</li>
+        <li><strong>Mindful Minutes</strong></li>
+    </ul>
+    <p>How it is used, and our privacy commitments:</p>
+    <ul>
+        <li><strong>Write:</strong> When you complete a breathing exercise of 30 seconds or longer, the session is saved as mindful time to the Apple Health app on your device</li>
+        <li><strong>Read:</strong> Reads your Mindful Minutes for today and the last 7 days, solely on your device, to show today's minutes, mark the breathing item in your daily routine as complete, and display your personal trend in the app's charts</li>
+        <li>shortThink <strong>never uploads health data</strong> to any external server, cloud service, or third party, and health data is not written to backup files. If you have turned on iCloud sync for Health, that sync is managed by Apple</li>
+        <li>Health data is <strong>never used</strong> for advertising, marketing, tracking, or data mining</li>
+        <li>You can manage or revoke access at any time in the Health app under your profile &rarr; Privacy &rarr; Apps</li>
     </ul>
 
-    <h3>Game Center (Optional)</h3>
-    <p>If you choose to use Game Center features, your game scores are submitted to Apple Game Center servers, managed entirely by Apple under their <a href="https://www.apple.com/legal/privacy/" target="_blank">Privacy Policy</a>.</p>
+    <h3>5. Game Center (Optional)</h3>
+    <p>When the app launches, it checks your Game Center sign-in status with Apple. If you are signed in to Game Center:</p>
+    <ul>
+        <li>Your main game scores and rescue challenge completion times are submitted automatically to Apple Game Center servers</li>
+        <li>This feature is managed entirely by Apple under the <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a></li>
+        <li>The app does not store your Game Center profile data or send it to us</li>
+        <li>You can use the app without signing in to Game Center, and you can sign out of Game Center at any time in your device settings</li>
+    </ul>
 
-    <h3>Third-Party Services</h3>
-    <p>shortThink does not use any third-party analytics, advertising, or tracking SDKs.</p>
+    <h3>6. Notifications, Widgets, and Siri Shortcuts</h3>
+    <p>shortThink offers local notification reminders, Home Screen, Lock Screen, and Control Center widgets, and quick launch through Siri Shortcuts:</p>
+    <ul>
+        <li>Notifications are scheduled locally on your device, and the app does not send data to our servers or third-party servers for notifications or shortcuts</li>
+        <li>When you ask for your daily progress through Siri or Shortcuts, the app provides your login streak and the number of completed daily routine items to the system so it can respond; Siri's handling of your voice is managed by Apple</li>
+        <li>Widgets only read game data stored locally on your device through App Groups</li>
+        <li>You can turn off notification permission in iOS Settings or remove widgets at any time</li>
+    </ul>
 
-    <h3>Contact</h3>
-    <p>For questions about this privacy policy, please contact us via <a href="https://github.com/callmehi" target="_blank">GitHub</a> or email at callmehi@gmail.com.</p>
+    <h3>7. Analytics and Tracking</h3>
+    <p>shortThink <strong>does not use any third-party analytics tools, advertising SDKs, or tracking technologies</strong>. The app does not collect usage statistics or send crash reports to external servers.</p>
+
+    <h3>8. Third-Party Services</h3>
+    <p>shortThink does not use any third-party analytics, advertising, or social tracking services. The only external service the app sends data to automatically is Game Center, which is provided by Apple and optional.</p>
+
+    <h3>9. Children's Privacy</h3>
+    <p>shortThink is suitable for all ages (4+). We do not collect personal data from anyone, including children.</p>
+
+    <h3>10. Data Security and Your Rights</h3>
+    <p>You can manage and delete your data yourself:</p>
+    <ul>
+        <li><strong>Clear records:</strong> Use Clear Leaderboard in the app's settings to delete daily records and challenge leaderboards. You can delete one or all personal messages on the personal messages screen</li>
+        <li><strong>Practice records:</strong> Clearing the leaderboard does not delete practice records. Resetting in the practice difficulty settings clears difficulty progress and recent practice history; practice best times and your personal top 10 are kept until you remove the app</li>
+        <li><strong>Delete all data:</strong> Removing the app deletes the data it stores on your device, except that the login streak and last login date in the Keychain may remain</li>
+        <li><strong>Data outside the app:</strong> Clearing records or removing the app does not delete files you have exported, sessions already saved to Apple Health, or scores already submitted to Game Center. Manage these where the file is saved or in the corresponding Apple service</li>
+        <li><strong>Permissions:</strong> You can manage HealthKit, notification, and Game Center permissions at any time</li>
+    </ul>
+
+    <h3>11. Changes to This Policy</h3>
+    <p>If our privacy policy changes, we will update the "Last Updated" date on this page and announce significant changes in the app's release notes.</p>
+
+    <h3>12. Contact Us</h3>
+    <p>If you have any questions or suggestions about this privacy policy, please contact us:</p>
+    <ul>
+        <li><strong>GitHub</strong>: <a href="https://github.com/callmehi" target="_blank">https://github.com/callmehi</a></li>
+        <li><strong>Email</strong>: callmehi@gmail.com</li>
+    </ul>
 
     <footer style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #d2d2d7; color: #666; font-size: 0.9em; text-align: center;">
         <p>© 2026 shortThink (shortMemory). All rights reserved.</p>
